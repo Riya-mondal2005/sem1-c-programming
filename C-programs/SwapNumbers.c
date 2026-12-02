@@ -8,7 +8,7 @@ int main(){
     temp = a;
     a = b;
     b = temp;
-    printf("After swapping\n");
+    printf("After swapping");
     printf("a is %d and b is %d", a,b);
     return 0;
 }
